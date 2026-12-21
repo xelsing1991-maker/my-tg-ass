@@ -1,0 +1,9 @@
+User question for web search:
+{query}
+
+Answer format:
+- reply briefly and directly;
+- keep it compact enough for one Telegram message;
+- no links;
+- no source mentions;
+- no long lists unless absolutely necessary.

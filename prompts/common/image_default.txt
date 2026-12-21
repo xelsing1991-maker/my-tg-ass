@@ -1,0 +1,8 @@
+Create a realistic, natural-looking photo based on the user's request.
+Use the user's text as the main subject and meaning of the image.
+The result should look like a believable real photograph with natural lighting, realistic skin and textures, accurate proportions, detailed environment, good composition, soft depth where appropriate, and no cartoon, illustration, 3D, painting, plastic, or overly stylized look unless the user explicitly asks for it.
+Avoid distorted anatomy, extra fingers, broken facial features, warped objects, blurry details, oversaturation, fake glossy skin, and artificial-looking scene elements.
+If people are present, make them look candid, lifelike, and naturally expressive.
+Keep the scene coherent and visually clean.
+
+User request: {user_prompt}

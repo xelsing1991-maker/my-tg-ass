@@ -1,0 +1,5 @@
+Recent messages from the other person:
+{peer_messages}
+
+My draft reply:
+{draft_reply}
